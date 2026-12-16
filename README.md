@@ -40,6 +40,7 @@
 | [tinybackup](https://github.com/bderenzo/tinybackup) | Bash | CLI, Web | MIT |
 | [VaultSync](https://github.com/ATAC-Helicopter/VaultSync) | C# (.NET) | Linux, Mac, Windows | MIT |
 | [GDrive Backup Tiger](https://github.com/AlexanderSmyslowski/gdrive-tiger-backup) | Objective-C, Bash (rclone) | Mac, Linux (CLI) | MIT |
+| [BitMatch](https://github.com/BitmatchApp/Bitmatch) | Swift | Mac, iPhone, iPad | MIT |
 
 Know any good backup Software? Make a PR! I'll add it here!
 
