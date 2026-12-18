@@ -41,6 +41,7 @@
 | [VaultSync](https://github.com/ATAC-Helicopter/VaultSync) | C# (.NET) | Linux, Mac, Windows | MIT |
 | [GDrive Backup Tiger](https://github.com/AlexanderSmyslowski/gdrive-tiger-backup) | Objective-C, Bash (rclone) | Mac, Linux (CLI) | MIT |
 | [BitMatch](https://github.com/BitmatchApp/Bitmatch) | Swift | Mac, iPhone, iPad | MIT |
+| [RowSafe](https://github.com/rowsafe/rowsafe) | Go | CLI (PostgreSQL on Linux) | Apache-2.0 |
 
 Know any good backup Software? Make a PR! I'll add it here!
 
