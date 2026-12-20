@@ -42,6 +42,7 @@
 | [GDrive Backup Tiger](https://github.com/AlexanderSmyslowski/gdrive-tiger-backup) | Objective-C, Bash (rclone) | Mac, Linux (CLI) | MIT |
 | [BitMatch](https://github.com/BitmatchApp/Bitmatch) | Swift | Mac, iPhone, iPad | MIT |
 | [nodh](https://github.com/uttam-gelot/nodh) | Rust | CLI, Mac, Windows, Linux | MIT |
+| [CryptoUpload](https://github.com/cryptoupload/CryptoUpload) | Rust | Windows, Linux | GPLv3 |
 
 Know any good backup Software? Make a PR! I'll add it here!
 
